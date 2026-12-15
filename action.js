@@ -9,7 +9,7 @@
     var zoneText = zoneBox.querySelector("[data-zone-text]");
     var zoneBtns = Array.prototype.slice.call(zoneBox.querySelectorAll("[data-zone]"));
     var zonesData = [
-      { name: "Фасад", text: "Новорядская, 120А: въезд, парковка и два этажа сервиса", src: "assets/hero-facade.webp", alt: "Фасад автосервиса АвтоЛегион-Сервис" },
+      { name: "Фасад", text: "Въезд, парковка и два этажа сервиса", src: "assets/hero-facade.webp", alt: "Фасад автосервиса АвтоЛегион-Сервис" },
       { name: "Приёмка", text: "Встречаем, слушаем и оформляем заказ-наряд", src: "assets/zone-reception.webp", alt: "Ресепшн автосервиса АвтоЛегион-Сервис" },
       { name: "Слесарный цех", text: "Подъёмники, ТО, двигатель, ходовая и тормоза", src: "assets/zone-box.webp", alt: "Слесарный цех с подъёмниками и машинами" },
       { name: "Кузовной цех", text: "Рихтовка, сварка, бамперы и восстановление кузова", src: "assets/zone-body.webp", alt: "Кузовной цех с оборудованием" },
@@ -183,7 +183,7 @@
     var bkTimesBox = bkBooking.querySelector("[data-bk-times]");
     var bkBubble = bkBooking.querySelector("[data-bk-bubble]");
     var bkCopied = document.querySelector("[data-bk-copied]");
-    var BK_TG = "legionservis";
+    var BK_TG = "";
     var bkMessage = bkBooking.dataset.message || "";
 
     var bkSetMessage = function (text) {
